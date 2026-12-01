@@ -37,6 +37,12 @@ Frontend (`http://127.0.0.1:5173`):
 
 ```bash
 cd frontend
+
+
+## Roles y Restricciones de Interfaz (v1.1)
+Para garantizar la integridad de las reglas de negocio, la interfaz de usuario se adapta dinámicamente según el perfil autenticado:
+- **Docente / Administrador:** Pueden crear nuevos tickets.
+- **Técnico de Soporte:** Tienen restringido el acceso al botón de "Nuevo ticket" y no pueden abrir incidencias desde la interfaz gráfica.
 npm ci
 copy .env.example .env                          # Linux/macOS: cp; completar valores
 npm run dev -- --host 127.0.0.1 --port 5173
