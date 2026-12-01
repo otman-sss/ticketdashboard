@@ -43,3 +43,7 @@ npm run dev -- --host 127.0.0.1 --port 5173
 ```
 
 Abrir `http://127.0.0.1:5173`.
+
+## Roles y Restricciones de Interfaz
+- **Docente / Administrador:** Pueden crear nuevos tickets.
+- **Técnico de Soporte:** Tienen restringido el acceso al botón de "Nuevo ticket"
